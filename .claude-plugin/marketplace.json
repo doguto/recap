@@ -1,0 +1,14 @@
+{
+  "name": "kuto-plugins",
+  "description": "Plugins by Kuto",
+  "owner": {
+    "name": "Kuto"
+  },
+  "plugins": [
+    {
+      "name": "year-recap",
+      "source": "./plugins/year-recap",
+      "description": "Turns a year of activity (GitHub, X, calendar, Drive, blogs) into a story-style recap deck."
+    }
+  ]
+}
