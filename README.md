@@ -1,4 +1,4 @@
-# year-recap
+# recap
 
 1年の活動を集めて、振り返りスライドにする Claude のスキルです。
 
@@ -7,7 +7,7 @@ A Claude skill that turns a year of activity into a story-style recap deck.
 ## Install
 
 ```bash
-claude plugin marketplace add doguto/year-recap
+claude plugin marketplace add doguto/recap
 claude plugin install recap@kuto-plugins
 ```
 

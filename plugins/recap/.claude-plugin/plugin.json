@@ -1,13 +1,13 @@
 {
   "name": "recap",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Turns a year of activity (GitHub, X, calendar, Drive, blogs) into a story-style recap deck.",
   "author": {
     "name": "Kuto",
     "url": "https://github.com/doguto"
   },
-  "homepage": "https://github.com/doguto/year-recap",
-  "repository": "https://github.com/doguto/year-recap",
+  "homepage": "https://github.com/doguto/recap",
+  "repository": "https://github.com/doguto/recap",
   "license": "MIT",
   "keywords": ["year-in-review", "recap", "slides", "github"]
 }
