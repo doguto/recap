@@ -8,13 +8,13 @@ A Claude skill that turns a year of activity into a story-style recap deck.
 
 ```bash
 claude plugin marketplace add doguto/year-recap
-claude plugin install year-recap@kuto-plugins
+claude plugin install recap@kuto-plugins
 ```
 
 ## Use
 
 ```
-/year-recap:year-recap
+/recap:year-recap
 ```
 
 「今年のまとめ作って」「make my year in review」でも動きます。四半期や1か月分も作れます。

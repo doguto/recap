@@ -1,6 +1,6 @@
 {
-  "name": "year-recap",
-  "version": "0.1.0",
+  "name": "recap",
+  "version": "0.2.0",
   "description": "Turns a year of activity (GitHub, X, calendar, Drive, blogs) into a story-style recap deck.",
   "author": {
     "name": "Kuto",
